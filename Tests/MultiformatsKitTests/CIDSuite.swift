@@ -9,8 +9,11 @@ import Foundation
 import Testing
 @testable import MultiformatsKit
 
-@Suite("CID Suite") struct CIDSuite {
-    @Test("Generates, then round trips between encoding and decoding a CIDv1.") func cidRoundtrip() async throws {
+@Suite()
+struct `CID Suite` {
+
+    @Test()
+    func `Generates, then round trips between encoding and decoding a CIDv1`() async throws {
         let text = "I'm feeling great today!"
 
         let cid = try await CID(content: text)

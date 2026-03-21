@@ -9,11 +9,14 @@ import Foundation
 import Testing
 @testable import MultiformatsKit
 
-@Suite("Multibase Suite") struct MultibaseSuite {
+@Suite()
+struct `Multibase Suite` {
 
-    @Suite("BaseN Tests") struct BaseNTests {
-        @Test("Roundtrips between decoding and encoding base32.")
-        func base32RoundTrip() async throws {
+    @Suite()
+    struct `BaseN Tests` {
+
+        @Test()
+        func `Roundtrips between decoding and encoding base32`() async throws {
             guard let text = "I'm feeling great today!".data(using: .utf8) else { return }
             let multibase = Multibase.base32Lower
             let encodedResult = multibase.encode(text)
