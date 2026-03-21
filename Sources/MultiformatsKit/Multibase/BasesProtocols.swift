@@ -15,7 +15,7 @@ import Foundation
 /// Conforming types must implement:
 /// - ``MultibaseEncoder/encode(_:)``
 /// - ``MultibaseDecoder/decode(_:)``
-public typealias MultibaseSendable = MultibaseEncoder & MultibaseDecoder & Sendable & Hashable & Equatable
+public typealias MultibaseSendable = MultibaseEncoder & MultibaseDecoder & Sendable & Equatable & Hashable
 
 /// Multibase encoder protocol that encodes data into a multibase string.
 public protocol MultibaseEncoder: Sendable {

@@ -47,7 +47,7 @@ import Foundation
 /// code values in compliance with the specification.
 ///
 /// - SeeAlso: ``Multicodec/Codec``, ``MulticodecError``, and ``Multicodec/allCases``.
-public enum Multicodec: Sendable, Hashable, Equatable {
+public enum Multicodec: Sendable, Equatable, Hashable {
 
     /// A codec representing CBOR data (code prefix `0x51`).
     public static let cbor: Codec = {
@@ -96,7 +96,7 @@ public enum Multicodec: Sendable, Hashable, Equatable {
     /// The `unwrap(_:)` method verifies the prefix and returns the original data.
     ///
     /// - Note: The prefix is always a single byte (`UInt8`) in this implementation.
-    public struct Codec: Sendable, Hashable, Codable, Equatable {
+    public struct Codec: Codable, Sendable, Equatable, Hashable {
 
         /// The name of the codec.
         public let name: String
