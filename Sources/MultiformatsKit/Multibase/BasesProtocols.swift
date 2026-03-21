@@ -7,7 +7,7 @@
 
 import Foundation
 
-/// A convenience `typealias` for a multibase encoder/decoder that is also `Sendable`.
+/// A convenience `typealias` for a multibase encoder/decoder.
 ///
 /// Use this typealias to represent types that support both encoding and decoding of
 /// multibase `String` objects.
@@ -15,7 +15,7 @@ import Foundation
 /// Conforming types must implement:
 /// - ``MultibaseEncoder/encode(_:)``
 /// - ``MultibaseDecoder/decode(_:)``
-public typealias MultibaseSendable = MultibaseEncoder & MultibaseDecoder & Sendable
+public typealias MultibaseSendable = MultibaseEncoder & MultibaseDecoder & Sendable & Hashable & Equatable
 
 /// Multibase encoder protocol that encodes data into a multibase string.
 public protocol MultibaseEncoder: Sendable {

@@ -63,10 +63,10 @@ import Foundation
 ///     }
 /// }
 /// ```
-public struct CID: Codable, Sendable, Hashable {
+public struct CID: Codable, Sendable, Hashable, Equatable {
 
     /// The version of the CID.
-    public enum CIDVersion: UInt8, Codable, Sendable, Hashable {
+    public enum CIDVersion: UInt8, Codable, Sendable, Hashable, Equatable {
 
         /// Version 0.
         case v0 = 0

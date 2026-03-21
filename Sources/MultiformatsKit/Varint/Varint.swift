@@ -8,7 +8,7 @@
 import Foundation
 
 /// A utility struct for encoding and decoding unsigned varints.
-public struct Varint {
+public struct Varint: Sendable, Hashable, Equatable {
 
     /// The maximum number of bytes a varint can have (from spec: at most 9 bytes).
     private static let maxBytes = 9

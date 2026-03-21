@@ -96,7 +96,7 @@ public enum Multicodec: Sendable, Hashable, Equatable {
     /// The `unwrap(_:)` method verifies the prefix and returns the original data.
     ///
     /// - Note: The prefix is always a single byte (`UInt8`) in this implementation.
-    public struct Codec: Sendable, Hashable, Codable {
+    public struct Codec: Sendable, Hashable, Codable, Equatable {
 
         /// The name of the codec.
         public let name: String

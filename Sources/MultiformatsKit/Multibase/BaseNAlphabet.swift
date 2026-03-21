@@ -14,7 +14,7 @@ import Foundation
 /// and decoding.
 ///
 /// Use ``BaseNAlphabet/create(alphabet:prefix:)`` to safely create a valid alphabet instance.
-public struct BaseNAlphabet: Sendable {
+public struct BaseNAlphabet: Sendable, Hashable, Equatable {
 
     /// The encoding character set.
     public let encode: [UInt8]

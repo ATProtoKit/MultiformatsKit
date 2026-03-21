@@ -17,7 +17,7 @@ import Foundation
 ///
 /// This struct is used in protocols like IPFS, IPLD, libp2p, and CID for verifying
 /// data integrity.
-public struct Multihash: Hashable, Codable, Sendable {
+public struct Multihash: Hashable, Codable, Sendable, Equatable {
 
     /// The multicodec indicating which hash function was used.
     public let codec: Multicodec.Codec
